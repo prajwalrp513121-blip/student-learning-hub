@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses - Student Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="logo">🎓 Student Hub</div>
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="index.html">🏠 Dashboard</a>
+            <a class="active" href="courses.html">📚 My Courses</a>
+            <a href="ai-assistant.html">🤖 AI Assistant</a>
+            <a href="goals.html">🎯 Daily Goals</a>
+            <a href="quiz.html">📝 Online Quiz</a>
+            <a href="streak.html">🔥 Study Streak</a>
+            <a href="leaderboard.html">🏆 Leaderboard</a>
+            <a href="materials.html">📖 Study Materials</a>
+            <a href="coding.html">💻 Coding Zone</a>
+            <a href="quiz.html">📝 Online Quiz</a>
+            <a href="progress.html">📊 My Progress</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>🌟 Keep Learning!</p>
+            <small>Your future starts today.</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>📚 My Courses</h2>
+                <p>Explore subjects and improve your skills.</p>
+            </div>
+            <div class="profile">
+                <div class="avatar">👨‍🎓</div>
+                <div>
+                    <strong>Student</strong>
+                    <small>Learner</small>
+                </div>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <p>✨ LEARN SOMETHING NEW</p>
+                <h1>Explore Your Courses! 📚</h1>
+                <p>Choose a subject and start learning today.</p>
+            </div>
+            <div class="welcome-emoji">🎓</div>
+        </section>
+
+        <section class="courses">
+            <div class="section-heading">
+                <h2>Available Courses</h2>
+                <p>Select your favourite subject.</p>
+            </div>
+
+            <div class="course-grid">
+
+                <div class="course-card">
+                    <div class="course-icon">💻</div>
+                    <h3>C Programming</h3>
+                    <p>Learn programming fundamentals and problem solving.</p>
+                    <button onclick="showMessage('C Programming')">
+                        Start Learning →
+                    </button>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">🐍</div>
+                    <h3>Python</h3>
+                    <p>Learn Python from basics to practical projects.</p>
+                    <button onclick="showMessage('Python')">
+                        Start Learning →
+                    </button>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">🌐</div>
+                    <h3>Web Development</h3>
+                    <p>Learn HTML, CSS and JavaScript.</p>
+                    <button onclick="showMessage('Web Development')">
+                        Start Learning →
+                    </button>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">☕</div>
+                    <h3>Java</h3>
+                    <p>Understand Java programming step by step.</p>
+                    <button onclick="showMessage('Java')">
+                        Start Learning →
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Streak | Student Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2>🎓 Student Hub</h2>
+
+        <button id="themeToggle" class="theme-toggle">
+            ☀️ Switch to Light Mode
+        </button>
+
+        <nav>
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="courses.html">📚 Courses</a>
+            <a href="materials.html">📖 Materials</a>
+            <a href="coding.html">💻 Coding Zone</a>
+            <a href="quiz.html">📝 Online Quiz</a>
+            <a href="streak.html">🔥 Study Streak</a>
+            <a href="progress.html">📊 My Progress</a>
+            <a href="leaderboard.html">🏆 Leaderboard</a>
+            <a href="ai-assistant.html">🤖 AI Assistant</a>
+            <a href="goals.html">🎯 Daily Goals</a>
+            <a href="streak.html" class="active">🔥 Study Streak</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <h1>🔥 Daily Study Streak</h1>
+        <p>Build a learning habit. One day at a time!</p>
+
+        <section class="streak-container">
+
+            <div class="streak-hero">
+                <div class="big-fire">🔥</div>
+                <h2 id="currentStreak">0 Days</h2>
+                <p>Current Study Streak</p>
+                <span id="streakMessage">Complete a quiz or learning goal to begin!</span>
+            </div>
+
+            <div class="streak-stats">
+
+                <div class="streak-stat-card">
+                    <span>🏆</span>
+                    <h2 id="longestStreak">0</h2>
+                    <p>Longest Streak</p>
+                </div>
+
+                <div class="streak-stat-card">
+                    <span>📅</span>
+                    <h2 id="totalStudyDays">0</h2>
+                    <p>Total Study Days</p>
+                </div>
+
+            </div>
+
+            <div class="streak-calendar">
+                <h2>📆 Last 7 Days</h2>
+                <p>Complete a quiz or a learning goal to mark a day.</p>
+                <div id="streakWeek" class="streak-week"></div>
+            </div>
+
+            <div class="streak-tip">
+                💡 <strong>Daily Tip:</strong>
+                Study a little every day. Consistency builds success!
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

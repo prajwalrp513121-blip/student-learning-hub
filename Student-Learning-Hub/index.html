@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Learning Hub</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">🎓 Student Hub</div>
+
+<button id="themeToggle" class="theme-toggle">
+    ☀️ Switch to Light Mode
+
+</button>
+        <p class="menu-title">MENU</p>
+
+       <nav>
+    <a class="active" href="index.html">🏠 Dashboard</a>
+    <a href="courses.html">📚 My Courses</a>
+    <a href="quiz.html">📝 Online Quiz</a>
+    <a href="materials.html">📖 Study Materials</a>
+    <a href="goals.html">🎯 Daily Goals</a>
+    <a href="streak.html">🔥 Study Streak</a>
+    <a href="ai-assistant.html">🤖 AI Assistant</a>
+    <a href="leaderboard.html">🏆 Leaderboard</a>
+    <a href="coding.html">💻 Coding Zone</a>
+    <a href="quiz.html">📝 Online Quiz</a>
+    <a href="progress.html">📊 My Progress</a>
+</nav>
+        <div class="sidebar-bottom">
+            <p>🌟 Keep Learning!</p>
+            <small>Your future starts today.</small>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="home">
+
+        <header class="topbar">
+            <div>
+                <h2>My Dashboard</h2>
+                <p>Welcome to your learning space!</p>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">👨‍🎓</div>
+                <div>
+                    <strong>Student</strong>
+                    <small>Learner</small>
+                </div>
+            </div>
+        </header>
+
+        <!-- Welcome -->
+        <section class="welcome">
+            <div>
+                <p>✨ YOUR LEARNING JOURNEY</p>
+                <h1>Hello, DUDE ! 👋</h1>
+                <p>Ready to learn something amazing today?</p>
+                <a href="#courses" class="start-btn">Start Learning →</a>
+            </div>
+            <div class="welcome-emoji">🚀</div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats" id="progress">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">📚</div>
+                <p>My Courses</p>
+                <h2>04</h2>
+                <small>Available courses</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">📝</div>
+                <p>Quizzes</p>
+                <h2>00</h2>
+                <small>Completed quizzes</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">🎯</div>
+                <p>Learning Goals</p>
+                <h2>01</h2>
+                <small>Daily target</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon pink">🔥</div>
+                <p>Study Streak</p>
+                <h2>01</h2>
+                <small>Days learning</small>
+            </div>
+
+        </section>
+
+        <!-- Courses -->
+        <section class="courses" id="courses">
+            <div class="section-heading">
+                <div>
+                    <h2>📖 Explore Your Learning</h2>
+                    <p>Choose your favourite subject.</p>
+                </div>
+            </div>
+
+            <div class="course-grid">
+
+                <div class="course-card" id="materials">
+                    <div class="course-icon">📚</div>
+                    <h3>Study Materials</h3>
+                    <p>Learn with notes and study resources.</p>
+                    <button onclick="showMessage('Study Materials')">
+                        Explore →
+                    </button>
+                </div>
+
+                <div class="course-card" id="coding">
+                    <div class="course-icon">💻</div>
+                    <h3>Coding Zone</h3>
+                    <p>Practice C, Python and Java programming.</p>
+                    <button onclick="showMessage('Coding Zone')">
+                        Start Coding →
+                    </button>
+                </div>
+
+                <div class="course-card" id="quiz">
+                    <div class="course-icon">📝</div>
+                    <h3>Online Quiz</h3>
+                    <p>Test your knowledge with MCQs.</p>
+                    <button onclick="showMessage('Online Quiz')">
+                        Take Quiz →
+                    </button>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">🎯</div>
+                    <h3>My Progress</h3>
+                    <p>Track your learning activities.</p>
+                    <button onclick="showMessage('My Progress')">
+                        View Progress →
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Daily Goal -->
+        <section class="goal">
+            <h2>🌟 Today's Motivation</h2>
+            <p>Small progress every day leads to big results!</p>
+            <div class="goal-bar">
+                <div></div>
+            </div>
+            <small>Let's make today productive!</small>
+        </section>
+
+        <footer>
+            Made with ❤️ for Students by PRAJJU | Student Learning Hub
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!-- Daily Study Streak -->
+
+<!-- DAILY STUDY TRACKER -->
+<section class="study-dashboard">
+
+    <div class="study-heading">
+        <div>
+            <h2>🔥 Your Study Journey</h2>
+            <p>Build a better learning habit, one day at a time.</p>
+        </div>
+        <span class="study-badge">✨ Student Zone</span>
+    </div>
+
+    <div class="study-stats">
+        <div class="study-stat">
+            <span>🔥</span>
+            <h3 id="streakCount">0</h3>
+            <p>Current Streak</p>
+        </div>
+
+        <div class="study-stat">
+            <span>🏆</span>
+            <h3 id="longestStreak">0</h3>
+            <p>Longest Streak</p>
+        </div>
+
+        <div class="study-stat">
+            <span>⏱️</span>
+            <h3 id="totalMinutes">0</h3>
+            <p>Study Minutes</p>
+        </div>
+
+        <div class="study-stat">
+            <span>🎯</span>
+            <h3>60 min</h3>
+            <p>Daily Target</p>
+        </div>
+    </div>
+
+    <div class="study-content">
+
+        <div class="study-calendar">
+            <h3>📅 Your Weekly Activity</h3>
+            <p>Complete your study session every day!</p>
+
+            <div class="week-days" id="weekCalendar">
+                <div>Mon</div>
+                <div>Tue</div>
+                <div>Wed</div>
+                <div>Thu</div>
+                <div>Fri</div>
+                <div>Sat</div>
+                <div>Sun</div>
+            </div>
+
+            <button class="streak-btn" onclick="updateStudyStreak()">
+                ✅ Mark Today as Studied
+            </button>
+
+            <p id="streakMessage">Start your learning journey today! 🚀</p>
+        </div>
+
+        <div class="study-material-box">
+            <h3>📚 Today's Study Plan</h3>
+
+            <div class="study-task">
+                <span>💻</span>
+                <div>
+                    <strong>C Programming</strong>
+                    <p>Practice arrays and strings</p>
+                </div>
+            </div>
+
+            <div class="study-task">
+                <span>🐍</span>
+                <div>
+                    <strong>Python Programming</strong>
+                    <p>Learn variables and loops</p>
+                </div>
+            </div>
+
+            <div class="study-task">
+                <span>🤖</span>
+                <div>
+                    <strong>AI & Machine Learning</strong>
+                    <p>Understand basic AI concepts</p>
+                </div>
+            </div>
+
+            <div class="study-tip">
+                💡 <strong>Study Tip:</strong>
+                Study for 25 minutes, then take a 5-minute break!
+            </div>
+        </div>
+
+    </div>
+</section>

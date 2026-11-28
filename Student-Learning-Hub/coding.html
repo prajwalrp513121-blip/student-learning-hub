@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Zone - Student Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="logo">🎓 Student Hub</div>
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="leaderboard.html">🏆 Leaderboard</a>
+            <a href="ai-assistant.html">🤖 AI Assistant</a>
+            <a href="goals.html">🎯 Daily Goals</a>
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="quiz.html">📝 Online Quiz</a>
+            <a href="streak.html">🔥 Study Streak</a>
+            <a href="courses.html">📚 My Courses</a>
+            <a href="materials.html">📖 Study Materials</a>
+            <a class="active" href="coding.html">💻 Coding Zone</a>
+            <a href="quiz.html">📝 Online Quiz</a>
+            <a href="progress.html">📊 My Progress</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>🌟 Keep Learning!</p>
+            <small>Your future starts today.</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>💻 Coding Zone</h2>
+                <p>Practice programming and improve your skills.</p>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">👨‍🎓</div>
+                <div>
+                    <strong>Student</strong>
+                    <small>Learner</small>
+                </div>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <p>✨ THINK • CODE • CREATE</p>
+                <h1>Welcome to Coding Zone! 🚀</h1>
+                <p>Learn programming one problem at a time.</p>
+            </div>
+            <div class="welcome-emoji">👨‍💻</div>
+        </section>
+
+        <section class="courses">
+
+            <div class="section-heading">
+                <h2>Choose Your Programming Language</h2>
+                <p>Start with beginner-friendly coding exercises.</p>
+            </div>
+
+            <div class="course-grid">
+
+                <div class="course-card">
+                    <div class="course-icon">🔵</div>
+                    <h3>C Programming</h3>
+                    <p>Practice variables, loops, arrays and functions.</p>
+                    <button onclick="showQuestions('c')">
+                        Practice C →
+                    </button>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">🐍</div>
+                    <h3>Python</h3>
+                    <p>Practice Python basics, conditions and loops.</p>
+                    <button onclick="showQuestions('python')">
+                        Practice Python →
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- C Questions -->
+        <section class="practice-section" id="c-section">
+            <h2>🔵 C Programming Practice</h2>
+            <p class="practice-subtitle">Try these beginner questions.</p>
+
+            <div class="question-card">
+                <span class="level">BEGINNER</span>
+                <h3>Question 1: Print Hello World</h3>
+                <p>Write a C program to display Hello World.</p>
+
+                <button onclick="toggleAnswer('c-answer-1')">
+                    Show / Hide Answer
+                </button>
+
+                <pre class="answer" id="c-answer-1"><code>#include &lt;stdio.h&gt;
+
+int main() {
+    printf("Hello World");
+    return 0;
+}</code></pre>
+            </div>
+
+            <div class="question-card">
+                <span class="level">BEGINNER</span>
+                <h3>Question 2: Add Two Numbers</h3>
+                <p>Write a C program to add two numbers.</p>
+
+                <button onclick="toggleAnswer('c-answer-2')">
+                    Show / Hide Answer
+                </button>
+
+                <pre class="answer" id="c-answer-2"><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int a = 10, b = 20;
+    int sum = a + b;
+
+    printf("Sum = %d", sum);
+    return 0;
+}</code></pre>
+            </div>
+
+            <div class="question-card">
+                <span class="level">BEGINNER</span>
+                <h3>Question 3: Check Even or Odd</h3>
+                <p>Write a program to check whether a number is even or odd.</p>
+
+                <button onclick="toggleAnswer('c-answer-3')">
+                    Show / Hide Answer
+                </button>
+
+                <pre class="answer" id="c-answer-3"><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int num = 8;
+
+    if (num % 2 == 0) {
+        printf("Even");
+    } else {
+        printf("Odd");
+    }
+
+    return 0;
+}</code></pre>
+            </div>
+        </section>
+
+        <!-- Python Questions -->
+        <section class="practice-section" id="python-section">
+            <h2>🐍 Python Practice</h2>
+            <p class="practice-subtitle">Learn Python through simple programs.</p>
+
+            <div class="question-card">
+                <span class="level">BEGINNER</span>
+                <h3>Question 1: Print Hello World</h3>
+                <p>Write a Python program to display Hello World.</p>
+
+                <button onclick="toggleAnswer('py-answer-1')">
+                    Show / Hide Answer
+                </button>
+
+                <pre class="answer" id="py-answer-1"><code>print("Hello World")</code></pre>
+            </div>
+
+            <div class="question-card">
+                <span class="level">BEGINNER</span>
+                <h3>Question 2: Add Two Numbers</h3>
+                <p>Write a Python program to add two numbers.</p>
+
+                <button onclick="toggleAnswer('py-answer-2')">
+                    Show / Hide Answer
+                </button>
+
+                <pre class="answer" id="py-answer-2"><code>a = 10
+b = 20
+
+sum = a + b
+
+print("Sum =", sum)</code></pre>
+            </div>
+
+            <div class="question-card">
+                <span class="level">BEGINNER</span>
+                <h3>Question 3: Check Even or Odd</h3>
+                <p>Write a Python program to check even or odd.</p>
+
+                <button onclick="toggleAnswer('py-answer-3')">
+                    Show / Hide Answer
+                </button>
+
+                <pre class="answer" id="py-answer-3"><code>num = 8
+
+if num % 2 == 0:
+    print("Even")
+else:
+    print("Odd")</code></pre>
+            </div>
+        </section>
+
+        <section class="goal">
+            <h2>🔥 Coding Motivation</h2>
+            <p>Don't just read code. Write it, run it, and understand it!</p>
+        </section>
+
+        <footer>
+            Made with ❤️ for Students by PRAJJU | Student Learning Hub
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

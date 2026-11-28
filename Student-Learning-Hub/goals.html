@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Learning Goals | Student Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2>🎓 Student Hub</h2>
+
+        <button id="themeToggle" class="theme-toggle">
+            ☀️ Switch to Light Mode
+        </button>
+
+        <nav>
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="courses.html">📚 Courses</a>
+            <a href="streak.html">🔥 Study Streak</a>
+            <a href="materials.html">📖 Materials</a>
+            <a href="coding.html">💻 Coding Zone</a>
+            <a href="goals.html" class="active">🎯 Daily Goals</a>
+            <a href="quiz.html">📝 Online Quiz</a>
+            <a href="quiz.html">📝 Online Quiz</a>
+            <a href="progress.html">📊 My Progress</a>
+            <a href="leaderboard.html">🏆 Leaderboard</a>
+            <a href="ai-assistant.html">🤖 AI Assistant</a>
+            <a href="goals.html" class="active">🎯 Daily Goals</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <h1>🎯 Daily Learning Goals</h1>
+        <p>Plan your day, complete your tasks and grow every day!</p>
+
+        <section class="goals-container">
+
+            <div class="goals-welcome">
+                <div>
+                    <h2>🚀 Today's Mission</h2>
+                    <p>Small steps every day create big success!</p>
+                </div>
+                <span>🌟 Stay Consistent DUDE </span>
+            </div>
+
+            <div class="goals-summary">
+
+                <div class="goal-stat">
+                    <span>📋</span>
+                    <h2 id="totalTasks">0</h2>
+                    <p>Total Tasks</p>
+                </div>
+
+                <div class="goal-stat">
+                    <span>✅</span>
+                    <h2 id="completedTasks">0</h2>
+                    <p>Completed</p>
+                </div>
+
+                <div class="goal-stat">
+                    <span>⏳</span>
+                    <h2 id="remainingTasks">0</h2>
+                    <p>Remaining</p>
+                </div>
+
+            </div>
+
+            <div class="goal-progress-card">
+                <div class="progress-heading">
+                    <h3>📈 Daily Progress</h3>
+                    <strong id="progressPercentage">0%</strong>
+                </div>
+
+                <div class="goal-progress-track">
+                    <div id="goalProgressBar"></div>
+                </div>
+
+                <p id="goalMotivation">
+                    Add your first goal and start learning! 💜
+                </p>
+            </div>
+
+            <div class="add-goal-card">
+                <h3>➕ Add a New Study Goal</h3>
+
+                <form id="goalForm">
+                    <input
+                        type="text"
+                        id="goalInput"
+                        placeholder="Example: Practice C programming arrays"
+                        maxlength="100"
+                        required
+                    >
+
+                    <button type="submit">Add Goal +</button>
+                </form>
+            </div>
+
+            <div class="goal-list-card">
+                <div class="goal-list-heading">
+                    <h3>📝 My Today's Tasks</h3>
+                    <span id="goalDate"></span>
+                </div>
+
+                <div id="goalList">
+                    <p class="empty-goals">
+                        No goals yet. Add your first study task! 📚
+                    </p>
+                </div>
+            </div>
+
+            <div class="goal-tip">
+                💡 <strong>Success Tip:</strong>
+                Focus on one task at a time. Consistency is more important than perfection!
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard - Student Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="logo">🎓 Student Hub</div>
+
+        <button id="themeToggle" class="theme-toggle">
+            ☀️ Switch to Light Mode
+        </button>
+
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="courses.html">📚 My Courses</a>
+            <a href="leaderboard.html">🏆 Leaderboard</a>
+            <a href="goals.html">🎯 Daily Goals</a>
+            <a href="quiz.html">📝 Online Quiz</a>
+            <a href="materials.html">📖 Study Materials</a>
+            <a href="streak.html">🔥 Study Streak</a>
+            <a href="ai-assistant.html">🤖 AI Assistant</a>
+            <a href="coding.html">💻 Coding Zone</a>
+            <a href="quiz.html">📝 Online Quiz</a>
+            <a href="progress.html">📊 My Progress</a>
+            <a class="active" href="leaderboard.html">🏆 Leaderboard</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>🌟 Keep Learning!</p>
+            <small>Your future starts today.</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>🏆 Student Leaderboard</h2>
+                <p>Learn, compete and achieve more!</p>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">👨‍🎓</div>
+                <div>
+                    <strong>Student</strong>
+                    <small>Learner</small>
+                </div>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <p>✨ DREAM BIG • WORK HARD</p>
+                <h1>Champions of Learning! 🏆</h1>
+                <p>Every point brings you closer to your goals.</p>
+            </div>
+            <div class="welcome-emoji">🥇</div>
+        </section>
+
+        <section class="leaderboard-section">
+
+            <div class="section-heading">
+                <h2>🌟 Top Students</h2>
+                <p>Rankings based on learning points.</p>
+            </div>
+
+            <div class="podium" id="podium"></div>
+
+            <div class="ranking-card">
+                <h2>🏅 All Rankings</h2>
+
+                <div class="ranking-header">
+                    <span>Rank</span>
+                    <span>Student</span>
+                    <span>Points</span>
+                </div>
+
+                <div id="leaderboardList"></div>
+            </div>
+
+        </section>
+
+        <section class="goal">
+            <h2>💜 Keep Going DUDE!</h2>
+            <p>Consistency is the secret to success. Learn something new every day!</p>
+        </section>
+
+        <footer>
+            Made with ❤️ for Students by PRAJJU | Student Learning Hub
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

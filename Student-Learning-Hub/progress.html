@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Progress - Student Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2>🎓 Student Hub</h2>
+
+        <button id="themeToggle" class="theme-toggle">
+            ☀️ Switch to Light Mode
+        </button>
+
+        <nav>
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="courses.html">📚 Courses</a>
+            <a href="materials.html">📖 Materials</a>
+            <a href="coding.html">💻 Coding Zone</a>
+            <a href="quiz.html">📝 Online Quiz</a>
+            <a href="progress.html" class="active">📊 My Progress</a>
+            <a href="leaderboard.html">🏆 Leaderboard</a>
+            <a href="ai-assistant.html">🤖 AI Assistant</a>
+            <a href="goals.html">🎯 Daily Goals</a>
+            <a href="streak.html">🔥 Study Streak</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <h1>📊 My Progress</h1>
+        <p>Track your learning journey and celebrate your achievements!</p>
+
+        <section class="smart-progress">
+
+            <div class="progress-welcome">
+                <h2>🌟 Your Learning Journey</h2>
+                <p>Every completed task brings you closer to success!</p>
+            </div>
+
+            <div class="progress-stats">
+
+                <div class="progress-stat-card">
+                    <span>📝</span>
+                    <h2 id="totalQuizzes">0</h2>
+                    <p>Quizzes Completed</p>
+                </div>
+
+                <div class="progress-stat-card">
+                    <span>⭐</span>
+                    <h2 id="averageScore">0%</h2>
+                    <p>Average Score</p>
+                </div>
+
+                <div class="progress-stat-card">
+                    <span>🏆</span>
+                    <h2 id="bestScore">0%</h2>
+                    <p>Best Score</p>
+                </div>
+
+                <div class="progress-stat-card">
+                    <span>🎯</span>
+                    <h2 id="todayGoals">0/0</h2>
+                    <p>Today's Goals</p>
+                </div>
+
+            </div>
+
+            <div class="progress-detail-card">
+                <h2>📊 Quiz Performance</h2>
+
+                <div id="quizHistory">
+                    <p>No quiz attempts yet. Complete a quiz to see your results!</p>
+                </div>
+            </div>
+
+            <div class="progress-detail-card">
+                <h2>🎯 Today's Learning Goals</h2>
+
+                <div class="overall-progress-track">
+                    <div id="overallGoalBar"></div>
+                </div>
+
+                <p id="goalProgressText">
+                    Complete your daily goals to track progress.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

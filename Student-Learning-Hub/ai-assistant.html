@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Assistant</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2>🎓 Student Hub</h2>
+
+        <button id="themeToggle" class="theme-toggle">
+            ☀️ Switch to Light Mode
+        </button>
+
+        <nav>
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="courses.html">📚 Courses</a>
+            <a href="ai-assistant.html">🤖 AI Assistant</a>
+            <a href="streak.html">🔥 Study Streak</a>
+            <a href="quiz.html">📝 Online Quiz</a>
+            <a href="goals.html">🎯 Daily Goals</a>
+            <a href="materials.html">📖 Materials</a>
+            <a href="coding.html">💻 Coding Zone</a>
+            <a href="quiz.html">📝 Online Quiz</a>
+            <a href="progress.html">📊 My Progress</a>
+            <a href="leaderboard.html">🏆 Leaderboard</a>
+            <a href="ai-assistant.html" class="active">🤖 AI Assistant</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <h1>🤖 AI Study Assistant</h1>
+        <p>Your personal learning companion. Ask, learn and grow!</p>
+
+        <div class="ai-chat-container">
+
+            <div class="ai-header">
+                <span>🤖</span>
+                <div>
+                    <h2>Study Buddy</h2>
+                    <p>Ready to help you learn!</p>
+                </div>
+                <button class="clear-chat-btn" onclick="clearChat()">
+    🗑️ Clear Chat
+</button>
+<span class="online-status">● Online</span>
+            </div>
+
+<div class="subject-selector">
+    <label for="studySubject">📚 Choose your subject:</label>
+
+    <select id="studySubject">
+        <option value="General">General Learning</option>
+        <option value="C Programming">C Programming</option>
+        <option value="Python">Python</option>
+        <option value="Mathematics">Mathematics</option>
+        <option value="Physics">Physics</option>
+        <option value="AI & ML">AI & Machine Learning</option>
+    </select>
+</div>
+
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="bot-message">
+                    👋 Hello student! I'm your Study Buddy.
+
+                    <br><br>
+                    Ask me about C programming, Python,
+                    engineering subjects or study tips!
+                </div>
+            </div>
+
+            <div class="suggested-questions">
+                <button onclick="askQuestion('What is C programming?')">
+                    💻 What is C?
+                </button>
+
+                <button onclick="askQuestion('Explain Python loops')">
+                    🐍 Python loops
+                </button>
+
+                <button onclick="askQuestion('Give me study tips')">
+                    🎯 Study tips
+                </button>
+            </div>
+
+            <div class="chat-input-area">
+                <input
+                    type="text"
+                    id="userQuestion"
+                    placeholder="Ask your study question..."
+                    onkeydown="if(event.key === 'Enter') sendMessage()"
+                >
+
+                <button onclick="sendMessage()">Send ➤</button>
+            </div>
+
+        </div>
+
+<!-- STUDY MATERIAL LIBRARY -->
+
+<div class="ai-materials">
+    <h2>📚 Study Material Library</h2>
+    <p>Quick access to your learning notes.</p>
+
+    <div class="material-links">
+        <a href="notes/c-programming.txt" download>
+            💻 C Programming Notes ⬇️
+        </a>
+
+        <a href="notes/python.txt" download>
+            🐍 Python Notes ⬇️
+        </a>
+
+        <a href="notes/mathematics.txt" download>
+            📐 Mathematics Notes ⬇️
+        </a>
+
+        <a href="notes/physics.txt" download>
+            ⚡ Physics Notes ⬇️
+        </a>
+    </div>
+</div>
+
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

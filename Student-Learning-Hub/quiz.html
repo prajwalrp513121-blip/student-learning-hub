@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz | Student Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2>🎓 Student Hub</h2>
+
+        <button id="themeToggle" class="theme-toggle">
+            ☀️ Switch to Light Mode
+        </button>
+
+        <nav>
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="streak.html">🔥 Study Streak</a>
+            <a href="courses.html">📚 Courses</a>
+            <a href="materials.html">📖 Materials</a>
+            <a href="coding.html">💻 Coding Zone</a>
+            <a href="quiz.html">📝 Online Quiz</a>
+            <a href="quiz.html" class="active">📝 Online Quiz</a>
+            <a href="progress.html">📊 My Progress</a>
+            <a href="leaderboard.html">🏆 Leaderboard</a>
+            <a href="ai-assistant.html">🤖 AI Assistant</a>
+            <a href="goals.html">🎯 Daily Goals</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <h1>📝 Interactive Quiz</h1>
+        <p>Test your knowledge and challenge yourself!</p>
+
+        <section class="quiz-container">
+
+            <div id="quizStart" class="quiz-start">
+                <div class="quiz-icon">🧠</div>
+                <h2>Welcome to the Knowledge Challenge!</h2>
+                <p>Choose a subject and start your quiz.</p>
+
+                <label for="quizSubject">📚 Select Subject</label>
+
+                <select id="quizSubject">
+                    <option value="C">C Programming</option>
+                    <option value="Python">Python</option>
+                    <option value="Computer">Computer Basics</option>
+                </select>
+
+                <button id="startQuizBtn" class="start-quiz-btn">
+                    🚀 Start Quiz
+                </button>
+            </div>
+
+            <div id="quizGame" class="quiz-game" hidden>
+
+                <div class="quiz-top">
+                    <span id="questionNumber">Question 1</span>
+                    <span id="quizScore">⭐ Score: 0</span>
+                </div>
+
+                <div class="quiz-progress-track">
+                    <div id="quizProgressBar"></div>
+                </div>
+
+                <h2 id="questionText">Question goes here</h2>
+
+                <div id="answerOptions" class="answer-options"></div>
+
+                <p id="answerFeedback" class="answer-feedback" aria-live="polite"></p>
+
+                <button id="nextQuestionBtn" class="next-question-btn" disabled>
+                    Next Question ➜
+                </button>
+
+            </div>
+
+            <div id="quizResult" class="quiz-result" hidden>
+                <div class="quiz-icon">🏆</div>
+                <h2>Quiz Completed!</h2>
+
+                <h1 id="finalScore">0 / 0</h1>
+                <p id="resultMessage">Well done!</p>
+
+                <button id="restartQuizBtn" class="start-quiz-btn">
+                    🔄 Try Again
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
